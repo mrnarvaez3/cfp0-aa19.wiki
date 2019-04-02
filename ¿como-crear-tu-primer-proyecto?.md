@@ -7,3 +7,5 @@
 6. Para agregar un archivo por ejemplo html. o una imagen debemos teclear git add [nombre del archivo] o si desea agregar todos y no de uno en uno se teclea git add -A.
 7. Seguidamente debemos digitar el comando git commit -m "iniciamos", cabe recalcar que entre comillas se coloca un mensaje para identificar nuestro commit, se recomienda algo especifico para poder saber lo que hicimos en ese comando.
 8. Finalmente con el comando git push estariamos ya guardando todos los cambios para asi luego poderlos visualizar en nuestro proyecto.
+
+![](https://github.com/mrnarvaez3/cfp0-aa19/blob/master/git.jpg?raw=true)
